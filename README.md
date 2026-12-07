@@ -2,7 +2,7 @@
 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/new/template/voicestudio?referralCode=sLjDXb&utm_medium=integration&utm_source=button&utm_campaign=voicestudio)
 
-[VoiceStudio](https://github.com/debpalash/VoiceStudio) is an open-source alternative to ElevenLabs. It clones a voice from a short sample, designs new voices from a description, generates speech in hundreds of languages, dubs videos, transcribes audio and builds audiobooks. This template runs the official VoiceStudio server image, so you get the full Studio web UI in your browser plus an OpenAI-compatible speech API. The models run inside the container, so your text and voice samples never go to a third-party API.
+[VoiceStudio](https://hub.docker.com/r/palashdeb/omnivoice-studio) is an open-source alternative to ElevenLabs. It clones a voice from a short sample, designs new voices from a description, generates speech in hundreds of languages, dubs videos, transcribes audio and builds audiobooks. This template runs the official VoiceStudio server image, so you get the full Studio web UI in your browser plus an OpenAI-compatible speech API. The models run inside the container, so your text and voice samples never go to a third-party API.
 
 ## About Hosting VoiceStudio
 
@@ -27,9 +27,7 @@ It's one service and a Railway volume.
 
 ### Deployment Dependencies
 
-- [VoiceStudio on GitHub](https://github.com/debpalash/VoiceStudio)
-- [Docker install guide](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/docker.md)
-- [API authentication](https://github.com/debpalash/VoiceStudio/blob/main/docs/api-auth.md)
+- [VoiceStudio on Docker Hub](https://hub.docker.com/r/palashdeb/omnivoice-studio) (the upstream README: quick start, image tags, volumes, configuration)
 - [Template source on GitHub](https://github.com/two-workspaces/voicestudio)
 
 ### Implementation Details
