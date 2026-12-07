@@ -53,7 +53,7 @@ Apps in the same Railway project can call `http://${{VoiceStudio.RAILWAY_PRIVATE
 
 **Resources and cost.** The image is about 6 GB (it ships PyTorch), so it needs the Hobby plan or higher. Railway bills cached files as memory, so every 5 minutes the template drops cached files the server isn't using; that saves about 1.5 GB. Measured on Railway: about 600 MB of RAM before the first generation and about 4.8 GB once a model is loaded. VoiceStudio keeps most of that memory even after it unloads an idle model, so at Railway's memory pricing a used instance costs around $48 a month if left running. Remove the service (or scale it down) when you're not using it. The default model takes about 3.4 GB of the 5 GB Hobby volume; grow the volume (Pro) or remove models you don't use from the Model Catalogue before installing more.
 
-**Updates.** The template pins a VoiceStudio release. To upgrade, change the image tag on the service to a newer `ghcr.io/debpalash/voicestudio:<version>` and redeploy; your data stays on the volume.
+**Updates.** The template pins the VoiceStudio 0.5.8 release image from Docker Hub (`palashdeb/omnivoice-studio`, by digest). The old `ghcr.io/debpalash/voicestudio` images can no longer be pulled, so if a redeploy fails with a pull error, set the service image to `palashdeb/omnivoice-studio:0.5.8` (the same build) or a newer `palashdeb/omnivoice-studio:<version>` and redeploy; your data stays on the volume.
 
 **Telemetry.** Product analytics are opt-in and off unless you accept the first-run prompt. Set `OMNIVOICE_ANALYTICS_DISABLED=1` to remove the prompt entirely.
 
